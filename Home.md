@@ -2,7 +2,7 @@
 >     py -m venv myenv
 >     myenv\Scripts\activate.bat
 >     py -m pip freeze > requirements.txt
->     py -m install django
+>     py -m pip install django
 >     django-admin --version
 >     django-admin startproject myproject
 >     cd myproject
